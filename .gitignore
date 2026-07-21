@@ -1,0 +1,39 @@
+# Entornos virtuales
+venv/
+env/
+.venv/
+ENV/
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Variables de entorno / credenciales
+.env
+*.env
+*.pem
+*.key
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+
+# Archivos de modelo o cache generados localmente (opcional)
+*.pkl
+*.joblib
+
+# Logs
+*.log
